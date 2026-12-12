@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vvlaiti3.github.io/xinwangyeruk/sitemap.xml
